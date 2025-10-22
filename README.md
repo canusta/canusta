@@ -1,5 +1,4 @@
 - 🔭 I’m currently working on new NFT.RefikAnadol.com
-- 🌱 I’m currently learning Python
 - 👯 I’m looking to collaborate on innovative web projects
 - 💬 Ask me about my paintings IG/@canusta.paintings
 - 📫 How to reach me: x/@canusta
