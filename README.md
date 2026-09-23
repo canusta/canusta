@@ -1,11 +1,11 @@
 # Hi, I'm Can Usta 👋
 
-I create digital experiences, make paintings, and dance.
+I create digital experiences at the intersection of design, technology, and art.
 
-- 🔭 Currently building the new [NFT.RefikAnadol.com](https://nft.refikanadol.com)
+- 🤖 Currently experimenting with AI, creative coding, and new ways to build for the web
 - 👯 Open to collaborating on innovative web projects
 - 🎨 See my paintings on Instagram: [@canusta.paintings](https://www.instagram.com/canusta.paintings/)
-- 💬 Find me on X: [@canusta](https://x.com/canusta)
+- 💬 Find me on X: [@canusta_com](https://x.com/canusta_com)
 - ⚡ Fun fact: I’m a professional swing dancer
 
 ## Elsewhere
