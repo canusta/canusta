@@ -1,9 +1,14 @@
-- 🔭 I’m currently working on new NFT.RefikAnadol.com
-- 👯 I’m looking to collaborate on innovative web projects
-- 💬 Ask me about my paintings IG/@canusta.paintings
-- 📫 How to reach me: x/@canusta
-- ⚡ Fun fact: I'm a professional swing dancer
+# Hi, I'm Can Usta 👋
 
-- My personal website: [CanUsta.com](https://canusta.com)
+I create digital experiences, make paintings, and dance.
 
-- My team website: [Common Studio London](https://common.studio)
+- 🔭 Currently building the new [NFT.RefikAnadol.com](https://nft.refikanadol.com)
+- 👯 Open to collaborating on innovative web projects
+- 🎨 See my paintings on Instagram: [@canusta.paintings](https://www.instagram.com/canusta.paintings/)
+- 💬 Find me on X: [@canusta](https://x.com/canusta)
+- ⚡ Fun fact: I’m a professional swing dancer
+
+## Elsewhere
+
+- Personal website: [CanUsta.com](https://canusta.com)
+- Studio: [Common Studio London](https://common.studio)
